@@ -18,7 +18,7 @@ _PACKAGE = "cooking-academy"
 _PACKS_DIR = str(_HERE / "skill-packs")
 _WEB = "--web" in sys.argv
 
-PACKS = []  # Will be populated as packs are added
+PACKS = ["","baking_101","kitchen_basics","world_cuisines"]  # Will be populated as packs are added
 
 def _web(pack_name, port=8080):
     from engine.web.server import serve
